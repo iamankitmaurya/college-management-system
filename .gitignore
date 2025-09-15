@@ -1,0 +1,27 @@
+echo "**/target/" >> .gitignore
+echo ".idea/" >> .gitignore
+echo "*.iml" >> .gitignore
+echo "*.log" >> .gitignore
+
+
+target/
+.idea/
+*.iml
+*.log
+
+
+
+# IntelliJ
+.idea/
+*.iml
+
+# Maven/Gradle build
+**/target/
+**/out/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
